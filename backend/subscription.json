@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Netflix",
+    "price": "₹599",
+    "renewalDate": "2025-07-10",
+    "alertBefore": 1,
+    "email": "demomailforthiru@gmail.com",
+    "notified": [
+      "d-1"
+    ]
+  },
+  {
+    "name": "JioSaavan",
+    "price": "₹799",
+    "renewalDate": "2025-07-10",
+    "alertBefore": 1,
+    "email": "demomailforthiru@gmail.com",
+    "notified": [
+      "confirmation",
+      "d-1"
+    ]
+  }
+]
